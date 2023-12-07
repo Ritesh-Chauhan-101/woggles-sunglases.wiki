@@ -1,5 +1,3 @@
-# Goggles By Woggles: Get Evergreen Sunglasses For Men At Affordable Prices
-
 Looking for sunglasses for men that are affordable and offer quality at the same time? Give your quest a break and check out the finest sunglasses by [Woggles](https://www.woggles.in/). With a wide taste of vintage, modern, and innovative designs we have got you all covered in our list. So, hold tight and find the shade shapes that best suit you.
 
 ## Sunglasses Shapes That Are Loved By Everyone
