@@ -1,5 +1,3 @@
-# Wayfarer Sunglasses For Men: An Evergreen Choice
-
 Whenever the term sunglasses gets used, Wayfarer automatically makes its space. Launched as one of the very first sunglasses models, Wayfarer sunglasses for men are still a captivating choice. During 80s, Wayfarer sunglasses became so famous that were spotted hundreds of times in movies and TV shows. With their extensive range of features and aesthetics, they are perceived as very classic and functional eyewear for every age group. Whether you are going out on a hot sunny day, attending a party, or any formal event, Wayfarers are useful everywhere. The so-called GEN-Zs are also not immune from the classic Wayfarer sunglasses for men, they find them as retro revealing articles.
 
 ## 10 Ways You Need Wayfarer Sunglasses For Men 
